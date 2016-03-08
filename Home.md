@@ -1,0 +1,1 @@
+Welcome to the RC-INFO-BOARD wiki! This page will eventually become a how-to guide on building your own 'RC-INFO-BOARD' timing or start/gantry lights display.
